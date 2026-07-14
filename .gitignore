@@ -1,0 +1,7 @@
+# This repo is documentation-only. Keep it that way.
+.env
+*.csv
+output/
+data/
+__pycache__/
+.DS_Store
